@@ -7,10 +7,13 @@ Converts a number between metric and imperial units for length, volume and mass,
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen)
+[![Live demo](https://img.shields.io/badge/demo-live-00C7B7?logo=netlify&logoColor=white)](https://precious-bonbon-converter.netlify.app/)
 
-[Features](#features) · [Getting started](#getting-started) · [How it works](#how-it-works) · [Contributing](#contributing) · [License](#license)
+[Live demo](https://precious-bonbon-converter.netlify.app/) · [Features](#features) · [Getting started](#getting-started) · [How it works](#how-it-works) · [Contributing](#contributing) · [License](#license)
 
-![The Unit Converter with a purple input panel and three dark result cards](docs/screenshot.png)
+**▶ [Try it live at precious-bonbon-converter.netlify.app](https://precious-bonbon-converter.netlify.app/)**. There's nothing to install: open the link and start converting.
+
+[![The Unit Converter with a purple input panel and three dark result cards](docs/screenshot.png)](https://precious-bonbon-converter.netlify.app/)
 
 ---
 
@@ -78,6 +81,8 @@ Then open <http://localhost:8000> for Python, or the URL that `serve` prints.
 
 ## Usage
 
+Open the [live demo](https://precious-bonbon-converter.netlify.app/), or run it locally (see [Getting started](#getting-started)). Then:
+
 1. Type a number into the box at the top.
 2. Click **Convert** or press `Enter`.
 3. Read the results in the Length, Volume and Mass cards.
@@ -116,9 +121,11 @@ To add a category, such as temperature or distance:
 
 ## Deployment
 
+The app is deployed on **Netlify** at <https://precious-bonbon-converter.netlify.app/>.
+
 The app is fully static, so any static host works: GitHub Pages, Netlify, Vercel or Cloudflare Pages.
 
-**GitHub Pages:**
+**To host your own copy on GitHub Pages:**
 
 1. Open the repository's **Settings → Pages**.
 2. Under **Build and deployment**, choose **Deploy from a branch**.
